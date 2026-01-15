@@ -3,29 +3,21 @@ Nous avons donc décidé de réaliser un site de streaming
 ## Les fonctionnalités non connectées
 -S'inscrire  
 -Se connecter  
--sélectionner par film  
--sélectionner par série  
+-Selectionner un contenu via le catalogue
 -voir les derniers ajouts  
 -rechercher un contenu
 ## Les fonctionnalités une fois connecté
 -liker des contenus
--voir ces contenus liker  
--sélectionner par film  
--sélectionner par série 
+-voir les contenus likés  
 -modifier son identifiant et mot de passe  
--voir les derniers ajouts  
--rechercher un contenu  
--dernière vue
+-voir son historique
 ## Les fonctionnalités une fois connecté en administrateur
--rajouter/suprimer des contenus  
--gérer les utilisateurs  
+-ajouter/suprimer des contenus
+-gérer le catalogue
+-gérer les utilisateurs
 -modifier son identifiant et mot de passe
--sélectionner par film  
--sélectionner par série  
--voir les derniers ajouts  
--rechercher un contenu
 
-### Compte administrateur
+### Comptes administrateurs
 identifiant : Gabriel  
 mot de passe : Gabriel123  
 
@@ -34,3 +26,4 @@ mot de passe : Julien12345
 
 identifiant : Chayan  
 mot de passe : Chayan12345
+
