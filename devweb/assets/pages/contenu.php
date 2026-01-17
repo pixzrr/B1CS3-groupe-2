@@ -14,11 +14,15 @@ $contenu = $connexion->query($sql);
 
 <?php
 foreach ($contenu AS $c){?>
-    <img id="content_bg" src="../../uploads/<?=$c['logo'] ?>">
-
+    <img id="content_bg" src="../../uploads/<?=$c['logo'] ?>" alt="<?= $c['nom']?>_bg">
+    
     <video controls src="../videos/test.mp4" type="video/mp4" alt="obligatoire"></video>
 
     <h2><?= $c['nom']?></h2>
+
+    <p><?= $c['year'] ?></p>
+
+    <p><?= $c['synopsis'] ?></p>
 <?php } ?>
 
 </main>

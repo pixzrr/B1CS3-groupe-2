@@ -662,13 +662,14 @@ main #profile_table th img{
 }
 
 .content_main #content_bg{
-    width: 90%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     opacity: 0.04;
     mask: linear-gradient(transparent, black, transparent);
-    position: absolute;
-    right: 0;
+    position: fixed;
+    top: 0;
+    z-index: 0;
 }
 
 .content_main video{
@@ -677,15 +678,30 @@ main #profile_table th img{
     border-radius: 2em;
     opacity: 1;
     margin: 2em 0 0em 0;
-    z-index: 0;
 
     transition: all 0.4s ease-in-out;
+    animation: videssso 2.5s ease-in-out;
+}
+
+@keyframes videssso {
+    0%{
+        opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
 }
 
 .content_main h2{
     width: 90%;
     justify-content: left;
     margin: 0.5em 0 1em 0;
+}
+
+.content_main p{
+    width: 100%;
+    text-align: center;
 }
 
 
@@ -721,6 +737,11 @@ main .deconnexion a:hover{
     color: black;
 }
 
+
+
+
+
+
 /*Infos*/
 
 ol,li{
@@ -733,6 +754,14 @@ main p{
     color : rgb(215, 215, 215);
     text-align: center;
 }
+
+
+
+
+
+
+
+
 
 /*Aside*/
 
@@ -749,9 +778,18 @@ aside{
     margin-right: -30em;
     display: flex;
     align-items: center;
+    padding-bottom: 2em;
+    overflow: scroll;
 
 
     transition: all 0.5s ease-in-out;
+}
+
+@media screen and (max-height: 800px) {
+    aside {
+    align-items: flex-start;
+    padding-bottom: 2em;
+    }
 }
 
 aside #view_less{

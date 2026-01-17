@@ -8,7 +8,8 @@
     }
 
     header p a{
-        padding: 0.5em
+        padding: 0.5em;
+        font-size: 0.8em;
     }
 
     header form{
@@ -16,13 +17,16 @@
         display: none;
     }
 
+
+
     nav{
         backdrop-filter: blur(10px); /*Flou du bg*/
         width: 0%;
-        height: fit-content;
+        height: 93%;
         max-width: 100%;
         z-index: 10;
         position: fixed;
+        overflow: scroll;
     }
 
     #mobile_burger{ /*Pour le toggle*/
@@ -144,7 +148,11 @@
 
     aside{
         width: 100%;
+        top:4em;
+        border-radius: 0;
         margin-right: -100%;
+        align-items:flex-start;
+        overflow: scroll;
     }
 
     #mobile_aside{
