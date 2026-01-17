@@ -1,6 +1,6 @@
 # Ouky  
 Nous avons donc décidé de réaliser un site de streaming
-## Les fonctionnalités non connectées
+## Les fonctionnalités en tant qu'invité
 -S'inscrire  
 -Se connecter  
 -Selectionner un contenu via le catalogue
@@ -26,4 +26,5 @@ mot de passe : Julien12345
 
 identifiant : Chayan  
 mot de passe : Chayan12345
+
 
