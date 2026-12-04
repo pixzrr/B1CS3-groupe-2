@@ -1,5 +1,5 @@
 # Ouky  
-Nous avons donc décidé de réaliser un site de streaming
+Ouky est un site de streaming fictif, créé afin de nous entrainer sur le développement web et la gestion de bases de données SQL.
 ## Les fonctionnalités en tant qu'invité
 -S'inscrire  
 -Se connecter  
